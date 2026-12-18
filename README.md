@@ -1,4 +1,4 @@
-# Yeric Gollut
+# Yeric 
 
 I design and build internal tools and AI agents for small organisations. I work with agentic workflows across models and providers. Where a rule is enough, I use a plain script. An agent handles the parts that need judgement, and another model reviews the agent's work.
 
