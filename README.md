@@ -1,6 +1,6 @@
 # Yeric Gollut
 
-I design and build internal tools and AI agents for small organisations. I work by directing Claude Code and Codex, then testing, reviewing and running what they produce.
+I design and build internal tools and AI agents for small organisations. I work with agentic workflows, across models and providers: I scope the problem, set the guardrails, and test what the agents produce before it goes into real use.
 
 Based in Vaud, Switzerland. French and English.
 
